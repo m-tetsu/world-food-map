@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-11-11T05:36:26.629Z",
+  "updatedAt": "2026-11-15T22:42:08.294Z",
   "countries": [
+    {
+      "name": "イタリア",
+      "code": 380,
+      "dishes": [
+        {
+          "name": "パニーニ",
+          "date": "2026-11-15",
+          "memo": "智、結はおかわりしてました",
+          "photo": "/photos/419c3359d2ef8007b871fb46d480cfa1.jpg",
+          "photoLarge": "/photos/419c3359d2ef8007b871fb46d480cfa1-large.jpg"
+        }
+      ]
+    },
     {
       "name": "スリランカ",
       "code": 144,
