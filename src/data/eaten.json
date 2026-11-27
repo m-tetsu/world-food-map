@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-15T22:42:08.294Z",
+  "updatedAt": "2026-11-27T10:38:49.996Z",
   "countries": [
     {
       "name": "イタリア",
@@ -37,6 +37,19 @@
           "memo": "",
           "photo": "/photos/3f6c3359d2ef80508a61d50e0121613e.jpg",
           "photoLarge": "/photos/3f6c3359d2ef80508a61d50e0121613e-large.jpg"
+        }
+      ]
+    },
+    {
+      "name": "中国",
+      "code": 156,
+      "dishes": [
+        {
+          "name": "四川麻婆豆腐",
+          "date": "2026-11-27",
+          "memo": "",
+          "photo": "/photos/425c3359d2ef805e8a51e0f97d6c3119.jpg",
+          "photoLarge": "/photos/425c3359d2ef805e8a51e0f97d6c3119-large.jpg"
         }
       ]
     },
